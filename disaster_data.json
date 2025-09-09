@@ -1,0 +1,16 @@
+[
+    {
+        "title": "Green earthquake alert (Magnitude 5.6M, Depth:10km) in Papua New Guinea",
+        "date": "19/02/2025 02:49 UTC",
+        "location": "Papua New Guinea",
+        "latitude": -6.315,
+        "longitude": 143.955
+    },
+    {
+        "title": "Green flood alert in Madagascar",
+        "date": "18/02/2025",
+        "location": "Madagascar",
+        "latitude": -18.8792,
+        "longitude": 47.5079
+    }
+]

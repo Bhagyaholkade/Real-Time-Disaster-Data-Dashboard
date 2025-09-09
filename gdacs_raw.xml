@@ -1,0 +1,1366 @@
+ï»¿<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" xmlns:gdacs="http://www.gdacs.org" xmlns:glide="http://glidenumber.net" xmlns:georss="http://www.georss.org/georss" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GDACS RSS information</title>
+    <link>https://www.gdacs.org/</link>
+    <copyright>public domain</copyright>
+    <description>Near real-time alerts about natural disaster with a potential humanitarian impact</description>
+    <managingEditor>stefano.paris@ext.ec.europa.eu</managingEditor>
+    <!--Records number 25-->
+    <!--Start 2/19/2025 9:15:04 AM-->
+    <!--=Start 2/19/2025 9:15:04 AM-->
+    <webMaster>stefano.paris@ext.ec.europa.eu</webMaster>
+    <pubDate>Wed, 19 Feb 2025 08:15:04 GMT</pubDate>
+    <atom:link href="https://www.gdacs.org/xml/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Green earthquake alert (Magnitude 5.6M, Depth:10km) in Papua New Guinea 19/02/2025 02:49 UTC, Few people affected (in MMI&gt;=VII).</title>
+      <description>On 2/19/2025 2:49:44 AM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected (in MMI&gt;=VII). The earthquake had Magnitude 5.6M, Depth:10km.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1623524_1.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1469046</link>
+      <pubDate>Wed, 19 Feb 2025 03:10:18 GMT</pubDate>
+      <gdacs:dateadded>Wed, 19 Feb 2025 03:10:18 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:17:25 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 19 Feb 2025 02:49:44 GMT</gdacs:fromdate>
+      <gdacs:todate>Wed, 19 Feb 2025 02:49:44 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>EQ1</dc:subject>
+      <guid isPermaLink="false">EQ1469046</guid>
+      <geo:Point>
+        <geo:lat>-9.0615</geo:lat>
+        <geo:long>152.799</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>148.799 156.799 -13.0615 -5.0615</gdacs:bbox>
+      <georss:point>-9.0615 152.799</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1469046/cap_1469046.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>EQ</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>0.01</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1469046</gdacs:eventid>
+      <gdacs:episodeid>1623524</gdacs:episodeid>
+      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
+      <gdacs:severity unit="M" value="5.6">Magnitude 5.6M, Depth:10km</gdacs:severity>
+      <gdacs:population unit="(in MMI&gt;=VII)" value="127">Few people affected (in MMI&gt;=VII)</gdacs:population>
+      <gdacs:vulnerability value="1.78228028098837" />
+      <gdacs:iso3>PNG</gdacs:iso3>
+      <gdacs:country>Papua New Guinea</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/EQ/1469046/rss_1469046.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green earthquake alert (Magnitude 5.7M, Depth:10km) in Indonesia 18/02/2025 23:39 UTC, 80 thousand in 100km.</title>
+      <description>On 2/18/2025 11:39:11 PM, an earthquake occurred in Indonesia potentially affecting 80 thousand in 100km. The earthquake had Magnitude 5.7M, Depth:10km.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1623487_1.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1469018</link>
+      <pubDate>Wed, 19 Feb 2025 00:01:13 GMT</pubDate>
+      <gdacs:dateadded>Wed, 19 Feb 2025 00:01:13 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 08:02:42 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Tue, 18 Feb 2025 23:39:11 GMT</gdacs:fromdate>
+      <gdacs:todate>Tue, 18 Feb 2025 23:39:11 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>EQ1</dc:subject>
+      <guid isPermaLink="false">EQ1469018</guid>
+      <geo:Point>
+        <geo:lat>-3.3727</geo:lat>
+        <geo:long>131.0344</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>127.0344 135.0344 -7.3727 0.6273</gdacs:bbox>
+      <georss:point>-3.3727 131.0344</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1469018/cap_1469018.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>EQ</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>0</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1469018</gdacs:eventid>
+      <gdacs:episodeid>1623487</gdacs:episodeid>
+      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
+      <gdacs:severity unit="M" value="5.7">Magnitude 5.7M, Depth:10km</gdacs:severity>
+      <gdacs:population unit="in MMI V" value="10326">10 thousand in MMI V</gdacs:population>
+      <gdacs:vulnerability value="1.62113293717696" />
+      <gdacs:iso3>IDN</gdacs:iso3>
+      <gdacs:country>Indonesia</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/EQ/1469018/rss_1469018.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green earthquake alert (Magnitude 5.6M, Depth:10km) in Chile 18/02/2025 17:18 UTC, 10 thousand in 100km.</title>
+      <description>On 2/18/2025 5:18:44 PM, an earthquake occurred in Chile potentially affecting 10 thousand in 100km. The earthquake had Magnitude 5.6M, Depth:10km.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1623431_1.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1468984</link>
+      <pubDate>Tue, 18 Feb 2025 17:37:56 GMT</pubDate>
+      <gdacs:dateadded>Tue, 18 Feb 2025 17:37:56 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Tue, 18 Feb 2025 19:44:23 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Tue, 18 Feb 2025 17:18:44 GMT</gdacs:fromdate>
+      <gdacs:todate>Tue, 18 Feb 2025 17:18:44 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>EQ1</dc:subject>
+      <guid isPermaLink="false">EQ1468984</guid>
+      <geo:Point>
+        <geo:lat>-26.1821</geo:lat>
+        <geo:long>-71.2022</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-75.2022 -67.2022 -30.1821 -22.1821</gdacs:bbox>
+      <georss:point>-26.1821 -71.2022</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1468984/cap_1468984.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>EQ</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>0</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1468984</gdacs:eventid>
+      <gdacs:episodeid>1623431</gdacs:episodeid>
+      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
+      <gdacs:severity unit="M" value="5.6">Magnitude 5.6M, Depth:10km</gdacs:severity>
+      <gdacs:population unit="in MMI IV" value="10573">10 thousand in MMI IV</gdacs:population>
+      <gdacs:vulnerability value="1.3145341380124" />
+      <gdacs:iso3>CHL</gdacs:iso3>
+      <gdacs:country>Chile</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/EQ/1468984/rss_1468984.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green earthquake alert (Magnitude 5.7M, Depth:13km) in Russian Federation 15/02/2025 01:48 UTC, Few people affected (in MMI&gt;=VII).</title>
+      <description>On 2/15/2025 1:48:10 AM, an earthquake occurred in Russian Federation potentially affecting Few people affected (in MMI&gt;=VII). The earthquake had Magnitude 5.7M, Depth:13km.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1622821_1.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1468365</link>
+      <pubDate>Sat, 15 Feb 2025 02:03:52 GMT</pubDate>
+      <gdacs:dateadded>Sat, 15 Feb 2025 02:03:52 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Sun, 16 Feb 2025 14:06:29 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Sat, 15 Feb 2025 01:48:10 GMT</gdacs:fromdate>
+      <gdacs:todate>Sat, 15 Feb 2025 01:48:10 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>EQ1</dc:subject>
+      <guid isPermaLink="false">EQ1468365</guid>
+      <geo:Point>
+        <geo:lat>50.0189</geo:lat>
+        <geo:long>88.293</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>84.293 92.293 46.0189 54.0189</gdacs:bbox>
+      <georss:point>50.0189 88.293</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/EQ/1468365/cap_1468365.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>EQ</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>0.01</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1468365</gdacs:eventid>
+      <gdacs:episodeid>1622821</gdacs:episodeid>
+      <gdacs:calculationtype>earthquakeonly</gdacs:calculationtype>
+      <gdacs:severity unit="M" value="5.7">Magnitude 5.7M, Depth:13km</gdacs:severity>
+      <gdacs:population unit="(in MMI&gt;=VII)" value="9">Few people affected (in MMI&gt;=VII)</gdacs:population>
+      <gdacs:vulnerability value="1.3145341380124" />
+      <gdacs:iso3>RUS</gdacs:iso3>
+      <gdacs:country>Russian Federation</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/EQ/1468365/rss_1468365.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green flood alert in Chile</title>
+      <description>On 14/02/2025, a flood started in Chile, lasting until 16/02/2025 (last update). The flood caused 0 deaths and 300 displaced .</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2025_1103116.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1103116</link>
+      <pubDate>Wed, 19 Feb 2025 05:51:23 GMT</pubDate>
+      <gdacs:dateadded>Wed, 19 Feb 2025 05:51:23 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:51:23 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Fri, 14 Feb 2025 01:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Sun, 16 Feb 2025 01:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>FL1</dc:subject>
+      <guid isPermaLink="false">FL1103116</guid>
+      <geo:Point>
+        <geo:lat>-20.4911417</geo:lat>
+        <geo:long>-69.3290752</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-73.3290752 -65.3290752 -24.4911417 -16.4911417</gdacs:bbox>
+      <georss:point>-20.4911417 -69.3290752</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/FL/1103116/cap_1103116.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/FL.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>FL</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1103116</gdacs:eventid>
+      <gdacs:episodeid>1</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="" value="0">Magnitude 0 </gdacs:severity>
+      <gdacs:population unit="Population Affected" value="0">0 deaths and 300 displaced </gdacs:population>
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>CHL</gdacs:iso3>
+      <gdacs:country>Chile</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/FL/1103116/rss_1103116.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green flood alert in Madagascar</title>
+      <description>On 14/02/2025, a flood started in Madagascar, lasting until 16/02/2025 (last update). The flood caused 0 deaths and 2936 displaced .</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2025_1103118.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1103118</link>
+      <pubDate>Wed, 19 Feb 2025 07:21:13 GMT</pubDate>
+      <gdacs:dateadded>Wed, 19 Feb 2025 07:21:13 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 07:21:13 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Fri, 14 Feb 2025 01:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Sun, 16 Feb 2025 01:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>0</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>FL1</dc:subject>
+      <guid isPermaLink="false">FL1103118</guid>
+      <geo:Point>
+        <geo:lat>-18.63403175</geo:lat>
+        <geo:long>47.487234601664</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>43.487234601664 51.487234601664 -22.63403175 -14.63403175</gdacs:bbox>
+      <georss:point>-18.63403175 47.487234601664</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/FL/1103118/cap_1103118.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/FL.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>FL</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1103118</gdacs:eventid>
+      <gdacs:episodeid>1</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="" value="0">Magnitude 0 </gdacs:severity>
+      <gdacs:population unit="Population Affected" value="0">0 deaths and 2936 displaced </gdacs:population>
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>MDG</gdacs:iso3>
+      <gdacs:country>Madagascar</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/FL/1103118/rss_1103118.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green flood alert in Italy</title>
+      <description>On 12/02/2025, a flood started in Italy, lasting until 16/02/2025 (last update). The flood caused 0 deaths and 28 displaced .</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2025_1103115.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1103115</link>
+      <pubDate>Fri, 14 Feb 2025 12:41:22 GMT</pubDate>
+      <gdacs:dateadded>Fri, 14 Feb 2025 12:41:22 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Mon, 17 Feb 2025 12:11:10 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 12 Feb 2025 01:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Sun, 16 Feb 2025 01:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>1</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>FL1</dc:subject>
+      <guid isPermaLink="false">FL1103115</guid>
+      <geo:Point>
+        <geo:lat>42.3102619</geo:lat>
+        <geo:long>13.9575901058489</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>9.9575901058489 17.9575901058489 38.3102619 46.3102619</gdacs:bbox>
+      <georss:point>42.3102619 13.9575901058489</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/FL/1103115/cap_1103115.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/FL.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>FL</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1103115</gdacs:eventid>
+      <gdacs:episodeid>2</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="" value="0">Magnitude 0 </gdacs:severity>
+      <gdacs:population unit="Population Affected" value="0">0 deaths and 6 displaced </gdacs:population>
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>ITA</gdacs:iso3>
+      <gdacs:country>Italy</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/FL/1103115/rss_1103115.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green flood alert in United States</title>
+      <description>On 02/02/2025, a flood started in United States, lasting until 15/02/2025 (last update). The flood caused 0 deaths and 250 displaced .</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2025_1103106.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1103106</link>
+      <pubDate>Thu, 06 Feb 2025 07:01:35 GMT</pubDate>
+      <gdacs:dateadded>Thu, 06 Feb 2025 07:01:35 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Fri, 14 Feb 2025 13:03:13 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Sun, 02 Feb 2025 01:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Sat, 15 Feb 2025 01:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>2</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>FL1</dc:subject>
+      <guid isPermaLink="false">FL1103106</guid>
+      <geo:Point>
+        <geo:lat>37.050096</geo:lat>
+        <geo:long>-121.99059</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-125.99059 -117.99059 33.050096 41.050096</gdacs:bbox>
+      <georss:point>37.050096 -121.99059</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/FL/1103106/cap_1103106.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/FL.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>FL</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1103106</gdacs:eventid>
+      <gdacs:episodeid>3</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="" value="0">Magnitude 0 </gdacs:severity>
+      <gdacs:population unit="Population Affected" value="0">0 deaths and 100 displaced </gdacs:population>
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>USA</gdacs:iso3>
+      <gdacs:country>United States</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/FL/1103106/rss_1103106.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green alert for tropical cyclone TALIAH-25. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).</title>
+      <description>From 02/02/2025 to 18/02/2025, a Tropical Storm (maximum wind speed of 157 km/h) TALIAH-25 was active in SWIndian. The cyclone affects these countries: [unknown] (vulnerability [unknown]). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/tc/1001141/1001141_36_tn.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=1001141</link>
+      <pubDate>Sun, 02 Feb 2025 02:08:00 GMT</pubDate>
+      <gdacs:dateadded>Sun, 02 Feb 2025 02:08:00 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:50:18 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Sun, 02 Feb 2025 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Tue, 18 Feb 2025 18:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>2</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>TC1</dc:subject>
+      <guid isPermaLink="false">TC1001141</guid>
+      <geo:Point>
+        <geo:lat>-31.1</geo:lat>
+        <geo:long>75.9</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>80.6040528562111 106.604052856211 -33.1729732651855 -7.17297326518551</gdacs:bbox>
+      <georss:point>-31.1 75.9</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/TC/1001141/cap_1001141.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/TC.png</gdacs:icon>
+      <gdacs:version>36</gdacs:version>
+      <gdacs:eventtype>TC</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>TALIAH-25</gdacs:eventname>
+      <gdacs:eventid>1001141</gdacs:eventid>
+      <gdacs:episodeid>36</gdacs:episodeid>
+      <gdacs:calculationtype>tropicalcyclonewithstormsurge</gdacs:calculationtype>
+      <gdacs:severity unit="km/h" value="157.4064">Tropical Storm (maximum wind speed of 74 km/h)</gdacs:severity>
+      <gdacs:population unit="Pop74" value="0">Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm)</gdacs:population>
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3 />
+      <gdacs:country />
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/TC/1001141/rss_1001141.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Green flood alert in Australia</title>
+      <description>On 17/01/2025, a flood started in Australia, lasting until 16/02/2025 (last update). The flood caused 1 deaths and 60 displaced .</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/fl/dfo2025_1103088.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1103088</link>
+      <pubDate>Sun, 19 Jan 2025 17:11:06 GMT</pubDate>
+      <gdacs:dateadded>Sun, 19 Jan 2025 17:11:06 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Mon, 17 Feb 2025 10:41:03 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>true</gdacs:iscurrent>
+      <gdacs:fromdate>Fri, 17 Jan 2025 01:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Sun, 16 Feb 2025 01:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>4</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>FL1</dc:subject>
+      <guid isPermaLink="false">FL1103088</guid>
+      <geo:Point>
+        <geo:lat>-20.6485118</geo:lat>
+        <geo:long>119.5905532</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>115.5905532 123.5905532 -24.6485118 -16.6485118</gdacs:bbox>
+      <georss:point>-20.6485118 119.5905532</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/FL/1103088/cap_1103088.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/FL.png</gdacs:icon>
+      <gdacs:version>1</gdacs:version>
+      <gdacs:eventtype>FL</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname />
+      <gdacs:eventid>1103088</gdacs:eventid>
+      <gdacs:episodeid>6</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="" value="0">Magnitude 0 </gdacs:severity>
+      <gdacs:population unit="Population Affected" value="0">0 deaths and 60 displaced </gdacs:population>
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>AUS</gdacs:iso3>
+      <gdacs:country>Australia</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/FL/1103088/rss_1103088.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Ireland, , </title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1017548_6.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1017548</link>
+      <pubDate>Fri, 10 Jan 2025 10:19:33 GMT</pubDate>
+      <gdacs:dateadded>Fri, 10 Jan 2025 10:19:33 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:58:02 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Mon, 21 Oct 2024 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>17</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1017548</guid>
+      <geo:Point>
+        <geo:lat>54.821</geo:lat>
+        <geo:long>-5.915</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-9.915 -1.915 50.821 58.821</gdacs:bbox>
+      <georss:point>54.821 -5.915</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1017548/cap_1017548.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>Northern UK and Ireland-2024</gdacs:eventname>
+      <gdacs:eventid>1017548</gdacs:eventid>
+      <gdacs:episodeid>6</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="63161">Minor impact for agricultural drought in 63161 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>IRL</gdacs:iso3>
+      <gdacs:country>Ireland, , </gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1017548/rss_1017548.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Israel, Iraq, Jordan, Lebanon, Syria, TÃ¼rkiye</title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1017535_3.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1017535</link>
+      <pubDate>Tue, 28 Jan 2025 13:59:42 GMT</pubDate>
+      <gdacs:dateadded>Tue, 28 Jan 2025 13:59:42 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:58:12 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Mon, 21 Oct 2024 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>17</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1017535</guid>
+      <geo:Point>
+        <geo:lat>35.763</geo:lat>
+        <geo:long>37.979</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>33.979 41.979 31.763 39.763</gdacs:bbox>
+      <georss:point>35.763 37.979</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1017535/cap_1017535.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>Syria, Lebanon, TÃ¼rkiye-2024</gdacs:eventname>
+      <gdacs:eventid>1017535</gdacs:eventid>
+      <gdacs:episodeid>3</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="188253">Minor impact for agricultural drought in 188253 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>ISR</gdacs:iso3>
+      <gdacs:country>Israel, Iraq, Jordan, Lebanon, Syria, TÃ¼rkiye</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1017535/rss_1017535.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Argentina</title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1017481_6.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1017481</link>
+      <pubDate>Fri, 10 Jan 2025 10:19:41 GMT</pubDate>
+      <gdacs:dateadded>Fri, 10 Jan 2025 10:19:41 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:58:07 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 21 Aug 2024 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>26</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1017481</guid>
+      <geo:Point>
+        <geo:lat>-38.5</geo:lat>
+        <geo:long>-67.5</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-71.5 -63.5 -42.5 -34.5</gdacs:bbox>
+      <georss:point>-38.5 -67.5</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1017481/cap_1017481.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>Central Argentina-2024</gdacs:eventname>
+      <gdacs:eventid>1017481</gdacs:eventid>
+      <gdacs:episodeid>6</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="9683">Minor impact for agricultural drought in 9683 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>ARG</gdacs:iso3>
+      <gdacs:country>Argentina</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1017481/rss_1017481.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in United States</title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1017227_19.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1017227</link>
+      <pubDate>Tue, 17 Sep 2024 15:02:16 GMT</pubDate>
+      <gdacs:dateadded>Tue, 17 Sep 2024 15:02:16 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:52 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Sun, 21 Jul 2024 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>30</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1017227</guid>
+      <geo:Point>
+        <geo:lat>44.882</geo:lat>
+        <geo:long>-104.79</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-108.79 -100.79 40.882 48.882</gdacs:bbox>
+      <georss:point>44.882 -104.79</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1017227/cap_1017227.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>United States of America-2024</gdacs:eventname>
+      <gdacs:eventid>1017227</gdacs:eventid>
+      <gdacs:episodeid>19</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="61378">Minor impact for agricultural drought in 61378 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>USA</gdacs:iso3>
+      <gdacs:country>United States</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1017227/rss_1017227.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in China, Laos, Myanmar, Thailand, Vietnam</title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1017173_13.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1017173</link>
+      <pubDate>Mon, 28 Oct 2024 14:10:03 GMT</pubDate>
+      <gdacs:dateadded>Mon, 28 Oct 2024 14:10:03 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:57 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Tue, 21 May 2024 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>39</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1017173</guid>
+      <geo:Point>
+        <geo:lat>29.427</geo:lat>
+        <geo:long>113.231</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>109.231 117.231 25.427 33.427</gdacs:bbox>
+      <georss:point>29.427 113.231</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1017173/cap_1017173.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>China, Vietnam, Laos-2024</gdacs:eventname>
+      <gdacs:eventid>1017173</gdacs:eventid>
+      <gdacs:episodeid>13</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="435156">Minor impact for agricultural drought in 435156 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>CHN</gdacs:iso3>
+      <gdacs:country>China, Laos, Myanmar, Thailand, Vietnam</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1017173/rss_1017173.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Belarus, Russia, Ukraine</title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1017051_26.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1017051</link>
+      <pubDate>Mon, 03 Jun 2024 09:39:59 GMT</pubDate>
+      <gdacs:dateadded>Mon, 03 Jun 2024 09:39:59 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:47 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Thu, 21 Mar 2024 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>48</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1017051</guid>
+      <geo:Point>
+        <geo:lat>48.424</geo:lat>
+        <geo:long>37.137</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>33.137 41.137 44.424 52.424</gdacs:bbox>
+      <georss:point>48.424 37.137</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1017051/cap_1017051.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>Southern Russia - Eastern Ukraine-2024</gdacs:eventname>
+      <gdacs:eventid>1017051</gdacs:eventid>
+      <gdacs:episodeid>26</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="120762">Minor impact for agricultural drought in 120762 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>BLR</gdacs:iso3>
+      <gdacs:country>Belarus, Russia, Ukraine</gdacs:country>
+      <gdacs:glide>OT-2022-000172-RUS</gdacs:glide>
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1017051/rss_1017051.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Mexico, United States</title>
+      <description>The  Drought alert level is Orange.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1016963_30.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1016963</link>
+      <pubDate>Tue, 23 Apr 2024 10:51:32 GMT</pubDate>
+      <gdacs:dateadded>Tue, 23 Apr 2024 10:51:32 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:33 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 21 Feb 2024 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>52</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR2</dc:subject>
+      <guid isPermaLink="false">DR1016963</guid>
+      <geo:Point>
+        <geo:lat>26.5</geo:lat>
+        <geo:long>-104.5</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-108.5 -100.5 22.5 30.5</gdacs:bbox>
+      <georss:point>26.5 -104.5</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1016963/cap_1016963.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Orange/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Orange</gdacs:alertlevel>
+      <gdacs:alertscore>2</gdacs:alertscore>
+      <gdacs:episodealertlevel>Orange</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>2</gdacs:episodealertscore>
+      <gdacs:eventname>Mexico, South-Western USA-2024</gdacs:eventname>
+      <gdacs:eventid>1016963</gdacs:eventid>
+      <gdacs:episodeid>30</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="318204">Medium impact for agricultural drought in 318204 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>MEX</gdacs:iso3>
+      <gdacs:country>Mexico, United States</gdacs:country>
+      <gdacs:glide>DR-2024-000076-BLZ</gdacs:glide>
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1016963/rss_1016963.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Central African Republic, Republic of Congo, Cameroon, Gabon, Equatorial Guinea, Nigeria</title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1016995_29.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1016995</link>
+      <pubDate>Fri, 03 May 2024 10:02:07 GMT</pubDate>
+      <gdacs:dateadded>Fri, 03 May 2024 10:02:07 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:38 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 21 Feb 2024 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>52</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1016995</guid>
+      <geo:Point>
+        <geo:lat>4.135</geo:lat>
+        <geo:long>12.632</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>8.632 16.632 0.135 8.135</gdacs:bbox>
+      <georss:point>4.135 12.632</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1016995/cap_1016995.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>Nigeria - Eastern Gulf of Guinea-2024</gdacs:eventname>
+      <gdacs:eventid>1016995</gdacs:eventid>
+      <gdacs:episodeid>29</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="176919">Minor impact for agricultural drought in 176919 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>CAF</gdacs:iso3>
+      <gdacs:country>Central African Republic, Republic of Congo, Cameroon, Gabon, Equatorial Guinea, Nigeria</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1016995/rss_1016995.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Guinea, Liberia, Sierra Leone</title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1016960_27.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1016960</link>
+      <pubDate>Fri, 24 May 2024 09:42:29 GMT</pubDate>
+      <gdacs:dateadded>Fri, 24 May 2024 09:42:29 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:43 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 21 Feb 2024 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>52</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1016960</guid>
+      <geo:Point>
+        <geo:lat>8.175</geo:lat>
+        <geo:long>-10.155</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-14.155 -6.155 4.175 12.175</gdacs:bbox>
+      <georss:point>8.175 -10.155</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1016960/cap_1016960.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>Western Africa-2024</gdacs:eventname>
+      <gdacs:eventid>1016960</gdacs:eventid>
+      <gdacs:episodeid>27</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="72540">Minor impact for agricultural drought in 72540 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>GIN</gdacs:iso3>
+      <gdacs:country>Guinea, Liberia, Sierra Leone</gdacs:country>
+      <gdacs:glide />
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1016960/rss_1016960.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Madagascar</title>
+      <description>The  Drought alert level is Orange.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1016833_41.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1016833</link>
+      <pubDate>Mon, 15 Jan 2024 14:39:51 GMT</pubDate>
+      <gdacs:dateadded>Mon, 15 Jan 2024 14:39:51 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:28 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Sat, 21 Oct 2023 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>69</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR2</dc:subject>
+      <guid isPermaLink="false">DR1016833</guid>
+      <geo:Point>
+        <geo:lat>-19.433</geo:lat>
+        <geo:long>47.566</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>43.566 51.566 -23.433 -15.433</gdacs:bbox>
+      <georss:point>-19.433 47.566</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1016833/cap_1016833.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Orange/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Orange</gdacs:alertlevel>
+      <gdacs:alertscore>2</gdacs:alertscore>
+      <gdacs:episodealertlevel>Orange</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>2</gdacs:episodealertscore>
+      <gdacs:eventname>Madagascar-2023</gdacs:eventname>
+      <gdacs:eventid>1016833</gdacs:eventid>
+      <gdacs:episodeid>41</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="211091">Medium impact for agricultural drought in 211091 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>MDG</gdacs:iso3>
+      <gdacs:country>Madagascar</gdacs:country>
+      <gdacs:glide>DR-2023-000270-MDG</gdacs:glide>
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1016833/rss_1016833.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Algeria, Spain, Morocco, Tunisia</title>
+      <description>The  Drought alert level is Orange.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1016686_47.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1016686</link>
+      <pubDate>Tue, 14 Nov 2023 08:20:00 GMT</pubDate>
+      <gdacs:dateadded>Tue, 14 Nov 2023 08:20:00 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:18 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Thu, 21 Sep 2023 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>74</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR2</dc:subject>
+      <guid isPermaLink="false">DR1016686</guid>
+      <geo:Point>
+        <geo:lat>33.524</geo:lat>
+        <geo:long>-4.53</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-8.53 -0.53 29.524 37.524</gdacs:bbox>
+      <georss:point>33.524 -4.53</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1016686/cap_1016686.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Orange/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Orange</gdacs:alertlevel>
+      <gdacs:alertscore>2</gdacs:alertscore>
+      <gdacs:episodealertlevel>Orange</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>2</gdacs:episodealertscore>
+      <gdacs:eventname>Northern Africa-2023</gdacs:eventname>
+      <gdacs:eventid>1016686</gdacs:eventid>
+      <gdacs:episodeid>47</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="289182">Medium impact for agricultural drought in 289182 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>DZA</gdacs:iso3>
+      <gdacs:country>Algeria, Spain, Morocco, Tunisia</gdacs:country>
+      <gdacs:glide>DR-2023-000260-DZA</gdacs:glide>
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1016686/rss_1016686.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Angola, Botswana, Democratic Republic of Congo, Lesotho, Malawi, Mozambique, Namibia, South Africa, Zambia, Zimbabwe</title>
+      <description>The  Drought alert level is Orange.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1016682_43.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1016682</link>
+      <pubDate>Fri, 22 Dec 2023 16:14:39 GMT</pubDate>
+      <gdacs:dateadded>Fri, 22 Dec 2023 16:14:39 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:23 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Mon, 21 Aug 2023 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>78</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR2</dc:subject>
+      <guid isPermaLink="false">DR1016682</guid>
+      <geo:Point>
+        <geo:lat>-15.199</geo:lat>
+        <geo:long>28.67</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>24.67 32.67 -19.199 -11.199</gdacs:bbox>
+      <georss:point>-15.199 28.67</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1016682/cap_1016682.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Orange/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Orange</gdacs:alertlevel>
+      <gdacs:alertscore>2</gdacs:alertscore>
+      <gdacs:episodealertlevel>Orange</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>2</gdacs:episodealertscore>
+      <gdacs:eventname>Southern Africa-2023</gdacs:eventname>
+      <gdacs:eventid>1016682</gdacs:eventid>
+      <gdacs:episodeid>43</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="565495">Medium impact for agricultural drought in 565495 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>AGO</gdacs:iso3>
+      <gdacs:country>Angola, Botswana, Democratic Republic of Congo, Lesotho, Malawi, Mozambique, Namibia, South Africa, Zambia, Zimbabwe</gdacs:country>
+      <gdacs:glide>DR-2023-000269-NAM</gdacs:glide>
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1016682/rss_1016682.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Bulgaria, Spain, Greece, Italy, Malta, TÃ¼rkiye</title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1016679_49.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1016679</link>
+      <pubDate>Fri, 20 Oct 2023 13:59:31 GMT</pubDate>
+      <gdacs:dateadded>Fri, 20 Oct 2023 13:59:31 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:13 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Fri, 11 Aug 2023 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>79</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1016679</guid>
+      <geo:Point>
+        <geo:lat>39.919</geo:lat>
+        <geo:long>18.194</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>14.194 22.194 35.919 43.919</gdacs:bbox>
+      <georss:point>39.919 18.194</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1016679/cap_1016679.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>Southern Europe-2023</gdacs:eventname>
+      <gdacs:eventid>1016679</gdacs:eventid>
+      <gdacs:episodeid>49</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="110017">Minor impact for agricultural drought in 110017 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>BGR</gdacs:iso3>
+      <gdacs:country>Bulgaria, Spain, Greece, Italy, Malta, TÃ¼rkiye</gdacs:country>
+      <gdacs:glide>DR-2023-000267-ALB</gdacs:glide>
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1016679/rss_1016679.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Hungary, Poland, Romania, Slovakia, Ukraine</title>
+      <description>The  Drought alert level is Green.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1016401_58.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1016401</link>
+      <pubDate>Fri, 14 Jul 2023 14:37:45 GMT</pubDate>
+      <gdacs:dateadded>Fri, 14 Jul 2023 14:37:45 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:03 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Sun, 21 May 2023 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>91</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR1</dc:subject>
+      <guid isPermaLink="false">DR1016401</guid>
+      <geo:Point>
+        <geo:lat>47.594</geo:lat>
+        <geo:long>22.412</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>18.412 26.412 43.594 51.594</gdacs:bbox>
+      <georss:point>47.594 22.412</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1016401/cap_1016401.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Green/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Green</gdacs:alertlevel>
+      <gdacs:alertscore>1</gdacs:alertscore>
+      <gdacs:episodealertlevel>Green</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>1</gdacs:episodealertscore>
+      <gdacs:eventname>Eastern Europe-2023</gdacs:eventname>
+      <gdacs:eventid>1016401</gdacs:eventid>
+      <gdacs:episodeid>58</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="66835">Minor impact for agricultural drought in 66835 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>HUN</gdacs:iso3>
+      <gdacs:country>Hungary, Poland, Romania, Slovakia, Ukraine</gdacs:country>
+      <gdacs:glide>DR-2023-000138-AUT</gdacs:glide>
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1016401/rss_1016401.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+    <item>
+      <title>Drought is on going in Bolivia, Brazil, Colombia, Guyana, Peru, Venezuela</title>
+      <description>The  Drought alert level is Orange.</description>
+      <enclosure type="image/png" length="1" url="https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/dr/dr1016449_53.png" />
+      <gdacs:temporary>false</gdacs:temporary>
+      <link>https://www.gdacs.org/report.aspx?eventtype=DR&amp;eventid=1016449</link>
+      <pubDate>Wed, 06 Sep 2023 12:19:52 GMT</pubDate>
+      <gdacs:dateadded>Wed, 06 Sep 2023 12:19:52 GMT</gdacs:dateadded>
+      <gdacs:datemodified>Wed, 19 Feb 2025 05:57:08 GMT</gdacs:datemodified>
+      <gdacs:iscurrent>false</gdacs:iscurrent>
+      <gdacs:fromdate>Wed, 21 Sep 2022 00:00:00 GMT</gdacs:fromdate>
+      <gdacs:todate>Mon, 17 Feb 2025 00:00:00 GMT</gdacs:todate>
+      <gdacs:durationinweek>126</gdacs:durationinweek>
+      <gdacs:year>2025</gdacs:year>
+      <dc:subject>DR2</dc:subject>
+      <guid isPermaLink="false">DR1016449</guid>
+      <geo:Point>
+        <geo:lat>-11.771</geo:lat>
+        <geo:long>-62.745</geo:long>
+      </geo:Point>
+      <!--gdacs:bbox format = lonmin lonmax latmin latmax-->
+      <gdacs:bbox>-66.745 -58.745 -15.771 -7.771</gdacs:bbox>
+      <georss:point>-11.771 -62.745</georss:point>
+      <gdacs:cap>https://www.gdacs.org/contentdata/resources/DR/1016449/cap_1016449.xml</gdacs:cap>
+      <gdacs:icon>https://www.gdacs.org/Images/gdacs_icons/alerts/Orange/DR.png</gdacs:icon>
+      <gdacs:version>0</gdacs:version>
+      <gdacs:eventtype>DR</gdacs:eventtype>
+      <gdacs:alertlevel>Orange</gdacs:alertlevel>
+      <gdacs:alertscore>2</gdacs:alertscore>
+      <gdacs:episodealertlevel>Orange</gdacs:episodealertlevel>
+      <gdacs:episodealertscore>2</gdacs:episodealertscore>
+      <gdacs:eventname>South America-2023</gdacs:eventname>
+      <gdacs:eventid>1016449</gdacs:eventid>
+      <gdacs:episodeid>53</gdacs:episodeid>
+      <gdacs:calculationtype />
+      <gdacs:severity unit="km2" value="885248">Medium impact for agricultural drought in 885248 km2</gdacs:severity>
+      <gdacs:population unit="" value="0" />
+      <gdacs:vulnerability value="0" />
+      <gdacs:iso3>BOL</gdacs:iso3>
+      <gdacs:country>Bolivia, Brazil, Colombia, Guyana, Peru, Venezuela</gdacs:country>
+      <gdacs:glide>DR-2023-000204-BRA</gdacs:glide>
+      <gdacs:mapimage />
+      <gdacs:maplink />
+      <gdacs:gtsimage />
+      <gdacs:gtslink />
+      <gdacs:resources>
+        <gdacs:resource id="event_rss" version="0" source="EC-JRC" url="https://www.gdacs.org//datareport/resources/DR/1016449/rss_1016449.xml" type="rss">
+          <gdacs:title>Event in rss format</gdacs:title>
+          <gdacs:description>Joint Research Center of the European Commission</gdacs:description>
+          <gdacs:acknowledgements>Copyright European Union. Syndication allowed, provided the source is acknowledged.</gdacs:acknowledgements>
+          <gdacs:accesslevel>Public</gdacs:accesslevel>
+        </gdacs:resource>
+      </gdacs:resources>
+    </item>
+  </channel>
+</rss><!--End 2/19/2025 9:15:07 AM-->
